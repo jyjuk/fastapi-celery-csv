@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.log
+*.sqlite3
+*.env
+.env.*
+
+# Virtual environment
+venv/
+ENV/
+env/
+
+# IDEs
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker artifacts
+*.pid
+*.gz
+*.tar
+*.bak
+*.swp
+
+# CSV output
+data/*.csv
+
+# Tests
+.pytest_cache/
+coverage.xml
+htmlcov/
